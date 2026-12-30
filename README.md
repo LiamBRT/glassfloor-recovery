@@ -10,4 +10,4 @@ Only eligible idle cash can be returned. Restricted rewards remain in the bank. 
 
 ### Source and verification
 
-The two JavaScript launchers include their browser code. The full independent build, dependency locks, transaction checks and tests are in **source.zip** and **source.bundle**, revision 4891210cd8806542c2ac2eff191f23f36941b409. To inspect the Git source, run **git clone source.bundle recovery**. Read its README before rebuilding. The client stops on a bank program mismatch. Obtain a new verified release after any program upgrade.
+The two JavaScript launchers include their browser code. The full independent build, dependency locks, transaction checks and tests are in **source.zip** and **source.bundle**, revision ba4406d45f5ea45b6781d1d4c08faaf7b6c9683d. To inspect the Git source, run **git clone source.bundle recovery**. Read its README before rebuilding. The client stops on a bank program mismatch. Obtain a new verified release after any program upgrade.
